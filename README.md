@@ -70,6 +70,31 @@ To move out of "Testing Mode" and send emails to any address:
 
 ## 🗺️ Project Map
 
+```text
+kibco_coffee/
+├── app/                      # Next.js 15 App Router
+│   ├── about/                # Kibco story and heritage
+│   ├── api/                  # Serverless functions (Resend Email API)
+│   ├── contact/              # Interactive contact page
+│   ├── gallery/              # Visual experience & cafe ambiance
+│   ├── menu/                 # Dynamic digital menu
+│   ├── globals.css           # Design system & custom Tailwind layers
+│   ├── layout.tsx            # Global state, fonts, and root structure
+│   └── page.tsx              # Immersive landing page experience
+├── components/               # Modular React components
+│   ├── ui/                   # Primitive design system components
+│   ├── contact-form.tsx      # Form logic with validation & email integration
+│   ├── fade-in.tsx           # Motion & entrance animations
+│   ├── floating-actions.tsx  # Dynamic UI floating elements
+│   ├── site-header.tsx       # Semantic navigation & branding
+│   └── site-footer.tsx       # Informational footer & social links
+├── lib/                      # Core logic and configuration
+│   ├── site-data.ts          # Centralized content management (Menu, SEO, Info)
+│   └── utils.ts              # Global utility functions
+├── public/                   # Optimized static assets
+│   └── images/               # High-fidelity cafe & coffee photography
+└── next.config.ts            # Framework orchestration
+```
 
 
 ---
